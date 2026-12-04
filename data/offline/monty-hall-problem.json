@@ -1,0 +1,158 @@
+{
+ "_note": "Hand-written practice data in the same shape as the live Wikipedia, Commons and Wikidata responses. IDs are made up.",
+ "title": "Monty Hall problem",
+ "cats": [
+  "Mathematics"
+ ],
+ "qid": "Q9000003",
+ "summary": {
+  "type": "standard",
+  "title": "Monty Hall problem",
+  "displaytitle": "Monty Hall problem",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "titles": {
+   "canonical": "Monty_Hall_problem",
+   "normalized": "Monty Hall problem",
+   "display": "Monty Hall problem"
+  },
+  "pageid": 9000003,
+  "thumbnail": {
+   "source": "/offline/monty-hall-problem.svg",
+   "width": 800,
+   "height": 500
+  },
+  "originalimage": {
+   "source": "/offline/monty-hall-problem.svg",
+   "width": 800,
+   "height": 500
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "description": "Probability puzzle based on a TV game show",
+  "description_source": "local",
+  "wikibase_item": "Q9000003",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+   }
+  },
+  "extract": "The Monty Hall problem is a probability puzzle based on a television game show. A contestant picks one of three doors, the host opens a different door to reveal a goat, and the contestant is offered the chance to switch. Most people feel it makes no difference, but switching actually doubles the chance of winning.",
+  "extract_html": "<p>The Monty Hall problem is a probability puzzle based on a television game show. A contestant picks one of three doors, the host opens a different door to reveal a goat, and the contestant is offered the chance to switch. Most people feel it makes no difference, but switching actually doubles the chance of winning.</p>"
+ },
+ "page": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 9000003,
+     "ns": 0,
+     "title": "Monty Hall problem",
+     "extract": "The Monty Hall problem is a probability puzzle based on a television game show. A contestant picks one of three doors, the host opens a different door to reveal a goat, and the contestant is offered the chance to switch. Most people feel it makes no difference, but switching actually doubles the chance of winning.\n\n\n== The puzzle ==\nBehind one of three doors is a car, and behind the other two are goats. You choose a door, and the host, who knows where the car is, always opens one of the other doors to reveal a goat.\nYou are then asked whether you want to stick with your first choice or switch to the remaining closed door.\n\n\n== Why switching wins ==\nYour first pick has a one in three chance of being right, and that does not change when the host opens a door. That leaves a two in three chance that the car is behind one of the other doors, and the host's reveal concentrates all of it onto the one remaining door.\nPlaying the game many times, switching wins about two games in three, while sticking wins about one in three.\n\n\n== A famous argument ==\nThe puzzle became widely known in 1990 when Marilyn vos Savant answered a reader's question about it in her magazine column and explained that switching is the better strategy.\nThousands of readers wrote in to disagree, including some mathematicians, before simulations and careful reasoning showed her answer was right.",
+     "pageimage": "Monty_Hall_problem.svg",
+     "thumbnail": {
+      "source": "/offline/monty-hall-problem.svg",
+      "width": 800,
+      "height": 500
+     }
+    }
+   ]
+  }
+ },
+ "commons": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": -1,
+     "ns": 6,
+     "title": "File:Monty_Hall_problem.svg",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "extmetadata": {
+        "Artist": {
+         "value": "<a href=\"#\">ABYSS practice art</a>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "CC0 (practice image)",
+         "source": "commons-desc-page"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "claims": {
+  "entities": {
+   "Q9000003": {
+    "type": "item",
+    "id": "Q9000003",
+    "claims": {
+     "P138": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P138",
+        "datavalue": {
+         "value": {
+          "entity-type": "item",
+          "numeric-id": 9000012,
+          "id": "Q9000012"
+         },
+         "type": "wikibase-entityid"
+        },
+        "datatype": "wikibase-item"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ],
+     "P571": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P571",
+        "datavalue": {
+         "value": {
+          "time": "+1975-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+         },
+         "type": "time"
+        },
+        "datatype": "time"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ]
+    }
+   }
+  },
+  "success": 1
+ },
+ "labels": {
+  "entities": {
+   "Q9000012": {
+    "type": "item",
+    "id": "Q9000012",
+    "labels": {
+     "en": {
+      "language": "en",
+      "value": "Monty Hall"
+     }
+    }
+   }
+  },
+  "success": 1
+ }
+}

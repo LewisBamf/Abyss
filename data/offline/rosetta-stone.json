@@ -1,0 +1,157 @@
+{
+ "_note": "Hand-written practice data in the same shape as the live Wikipedia, Commons and Wikidata responses. IDs are made up.",
+ "title": "Rosetta Stone",
+ "cats": [
+  "History"
+ ],
+ "qid": "Q9000004",
+ "summary": {
+  "type": "standard",
+  "title": "Rosetta Stone",
+  "displaytitle": "Rosetta Stone",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "titles": {
+   "canonical": "Rosetta_Stone",
+   "normalized": "Rosetta Stone",
+   "display": "Rosetta Stone"
+  },
+  "pageid": 9000004,
+  "thumbnail": {
+   "source": "/offline/rosetta-stone.svg",
+   "width": 800,
+   "height": 500
+  },
+  "originalimage": {
+   "source": "/offline/rosetta-stone.svg",
+   "width": 800,
+   "height": 500
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "description": "Ancient Egyptian decree carved on a stone slab",
+  "description_source": "local",
+  "wikibase_item": "Q9000004",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+   }
+  },
+  "extract": "The Rosetta Stone is a slab of dark stone carved in 196 BCE with the same royal decree written three times, in different scripts. Because one of them was ancient Greek, which scholars could read, it became the key to understanding Egyptian hieroglyphs.",
+  "extract_html": "<p>The Rosetta Stone is a slab of dark stone carved in 196 BCE with the same royal decree written three times, in different scripts. Because one of them was ancient Greek, which scholars could read, it became the key to understanding Egyptian hieroglyphs.</p>"
+ },
+ "page": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 9000004,
+     "ns": 0,
+     "title": "Rosetta Stone",
+     "extract": "The Rosetta Stone is a slab of dark stone carved in 196 BCE with the same royal decree written three times, in different scripts. Because one of them was ancient Greek, which scholars could read, it became the key to understanding Egyptian hieroglyphs.\n\n\n== Three scripts ==\nThe decree appears in Egyptian hieroglyphs, in Demotic, a later everyday Egyptian script, and in ancient Greek. It records honours given to the king Ptolemy V by a council of priests.\nThe three texts say essentially the same thing, so scholars could compare them line by line.\n\n\n== Discovery ==\nFrench soldiers working on a fort near the town of Rashid, known to Europeans as Rosetta, found the stone in 1799 during Napoleon's campaign in Egypt. After the French were defeated it passed to Britain under the terms of surrender.\nIt has been in the British Museum in London since 1802, and is one of the most visited objects in the collection.\n\n\n== Deciphering ==\nThomas Young made early progress by showing that some hieroglyphs spelled royal names. In 1822 Jean-Francois Champollion announced that hieroglyphs combined signs for sounds with signs for ideas, and the ancient script could finally be read.\nHis work opened Egyptian history to be read in the Egyptians' own words.",
+     "pageimage": "Rosetta_Stone.svg",
+     "thumbnail": {
+      "source": "/offline/rosetta-stone.svg",
+      "width": 800,
+      "height": 500
+     }
+    }
+   ]
+  }
+ },
+ "commons": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": -1,
+     "ns": 6,
+     "title": "File:Rosetta_Stone.svg",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "extmetadata": {
+        "Artist": {
+         "value": "<a href=\"#\">ABYSS practice art</a>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "CC0 (practice image)",
+         "source": "commons-desc-page"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "claims": {
+  "entities": {
+   "Q9000004": {
+    "type": "item",
+    "id": "Q9000004",
+    "claims": {
+     "P571": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P571",
+        "datavalue": {
+         "value": {
+          "time": "-0196-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+         },
+         "type": "time"
+        },
+        "datatype": "time"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ],
+     "P2067": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P2067",
+        "datavalue": {
+         "value": {
+          "amount": "+760",
+          "unit": "http://www.wikidata.org/entity/Q11570"
+         },
+         "type": "quantity"
+        },
+        "datatype": "quantity"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ]
+    }
+   }
+  },
+  "success": 1
+ },
+ "labels": {
+  "entities": {
+   "Q11570": {
+    "type": "item",
+    "id": "Q11570",
+    "labels": {
+     "en": {
+      "language": "en",
+      "value": "kilogram"
+     }
+    }
+   }
+  },
+  "success": 1
+ }
+}

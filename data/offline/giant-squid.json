@@ -1,0 +1,209 @@
+{
+ "_note": "Hand-written practice data in the same shape as the live Wikipedia, Commons and Wikidata responses. IDs are made up.",
+ "title": "Giant squid",
+ "cats": [
+  "Animal",
+  "Deep sea"
+ ],
+ "qid": "Q9000001",
+ "summary": {
+  "type": "standard",
+  "title": "Giant squid",
+  "displaytitle": "Giant squid",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "titles": {
+   "canonical": "Giant_squid",
+   "normalized": "Giant squid",
+   "display": "Giant squid"
+  },
+  "pageid": 9000001,
+  "thumbnail": {
+   "source": "/offline/giant-squid.svg",
+   "width": 800,
+   "height": 500
+  },
+  "originalimage": {
+   "source": "/offline/giant-squid.svg",
+   "width": 800,
+   "height": 500
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "description": "Deep-sea cephalopod",
+  "description_source": "local",
+  "wikibase_item": "Q9000001",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Giant_squid"
+   }
+  },
+  "extract": "The giant squid is an enormous deep-sea cephalopod, famous for its size, its huge eyes and for staying hidden for most of human history. It lives in cold, dark water far below the surface, and was only photographed alive in its natural habitat in 2004.",
+  "extract_html": "<p>The giant squid is an enormous deep-sea cephalopod, famous for its size, its huge eyes and for staying hidden for most of human history. It lives in cold, dark water far below the surface, and was only photographed alive in its natural habitat in 2004.</p>"
+ },
+ "page": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 9000001,
+     "ns": 0,
+     "title": "Giant squid",
+     "extract": "The giant squid is an enormous deep-sea cephalopod, famous for its size, its huge eyes and for staying hidden for most of human history. It lives in cold, dark water far below the surface, and was only photographed alive in its natural habitat in 2004.\n\n\n== Description ==\nGiant squid are among the largest invertebrates on Earth. Females are generally bigger than males and can reach about 13 metres including the two long feeding tentacles, though most of that length is tentacle rather than body.\nTheir eyes are the largest of any animal, roughly the size of a dinner plate, which helps them catch the faintest glimmer of light in the deep. Eight arms and two tentacles lined with toothed suckers surround a sharp, parrot-like beak.\n\n\n== Habitat ==\nGiant squid are found in oceans around the world, usually in water several hundred metres deep, where sunlight has faded to almost nothing. Much of what is known comes from specimens washed ashore or caught in fishing nets.\nSperm whales hunt them, and the circular scars left by squid suckers on whale skin are one of the main clues to how deep and how often the two meet.\n\n\n== Discovery ==\nFor centuries the giant squid was treated as sailors' legend. The first photographs of a live animal in its natural habitat were taken in 2004, and the first video of one in the deep was recorded in 2012.\nResearchers now use cameras with dim red light, which many deep-sea animals cannot see, to watch for them without scaring them off.",
+     "pageimage": "Giant_squid.svg",
+     "thumbnail": {
+      "source": "/offline/giant-squid.svg",
+      "width": 800,
+      "height": 500
+     }
+    }
+   ]
+  }
+ },
+ "commons": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": -1,
+     "ns": 6,
+     "title": "File:Giant_squid.svg",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "extmetadata": {
+        "Artist": {
+         "value": "<a href=\"#\">ABYSS practice art</a>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "CC0 (practice image)",
+         "source": "commons-desc-page"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "claims": {
+  "entities": {
+   "Q9000001": {
+    "type": "item",
+    "id": "Q9000001",
+    "claims": {
+     "P225": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P225",
+        "datavalue": {
+         "value": "Architeuthis",
+         "type": "string"
+        },
+        "datatype": "string"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ],
+     "P105": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P105",
+        "datavalue": {
+         "value": {
+          "entity-type": "item",
+          "numeric-id": 34740,
+          "id": "Q34740"
+         },
+         "type": "wikibase-entityid"
+        },
+        "datatype": "wikibase-item"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ],
+     "P141": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P141",
+        "datavalue": {
+         "value": {
+          "entity-type": "item",
+          "numeric-id": 211005,
+          "id": "Q211005"
+         },
+         "type": "wikibase-entityid"
+        },
+        "datatype": "wikibase-item"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ],
+     "P2043": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P2043",
+        "datavalue": {
+         "value": {
+          "amount": "+13",
+          "unit": "http://www.wikidata.org/entity/Q11573"
+         },
+         "type": "quantity"
+        },
+        "datatype": "quantity"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ]
+    }
+   }
+  },
+  "success": 1
+ },
+ "labels": {
+  "entities": {
+   "Q34740": {
+    "type": "item",
+    "id": "Q34740",
+    "labels": {
+     "en": {
+      "language": "en",
+      "value": "genus"
+     }
+    }
+   },
+   "Q211005": {
+    "type": "item",
+    "id": "Q211005",
+    "labels": {
+     "en": {
+      "language": "en",
+      "value": "least concern"
+     }
+    }
+   },
+   "Q11573": {
+    "type": "item",
+    "id": "Q11573",
+    "labels": {
+     "en": {
+      "language": "en",
+      "value": "metre"
+     }
+    }
+   }
+  },
+  "success": 1
+ }
+}

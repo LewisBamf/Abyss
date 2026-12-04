@@ -1,0 +1,185 @@
+{
+ "_note": "Hand-written practice data in the same shape as the live Wikipedia, Commons and Wikidata responses. IDs are made up.",
+ "title": "Mount Everest",
+ "cats": [
+  "Geography"
+ ],
+ "qid": "Q9000002",
+ "summary": {
+  "type": "standard",
+  "title": "Mount Everest",
+  "displaytitle": "Mount Everest",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "titles": {
+   "canonical": "Mount_Everest",
+   "normalized": "Mount Everest",
+   "display": "Mount Everest"
+  },
+  "pageid": 9000002,
+  "thumbnail": {
+   "source": "/offline/mount-everest.svg",
+   "width": 800,
+   "height": 500
+  },
+  "originalimage": {
+   "source": "/offline/mount-everest.svg",
+   "width": 800,
+   "height": 500
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "description": "Highest mountain above sea level",
+  "description_source": "local",
+  "wikibase_item": "Q9000002",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Mount_Everest"
+   }
+  },
+  "extract": "Mount Everest is the highest mountain above sea level, rising on the border between Nepal and the Tibet Autonomous Region of China. Its summit is the highest point on Earth's surface measured from sea level.",
+  "extract_html": "<p>Mount Everest is the highest mountain above sea level, rising on the border between Nepal and the Tibet Autonomous Region of China. Its summit is the highest point on Earth's surface measured from sea level.</p>"
+ },
+ "page": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 9000002,
+     "ns": 0,
+     "title": "Mount Everest",
+     "extract": "Mount Everest is the highest mountain above sea level, rising on the border between Nepal and the Tibet Autonomous Region of China. Its summit is the highest point on Earth's surface measured from sea level.\n\n\n== Names and measurement ==\nNepalis call the mountain Sagarmatha and Tibetans call it Chomolungma. The English name honours Sir George Everest, a former Surveyor General of India, and was adopted in 1865.\nIts height has been measured many times. In 2020 Nepal and China jointly announced a figure of 8,848.86 metres above sea level.\n\n\n== First ascent ==\nEarly surveyors knew it only as Peak XV before it was identified as the highest peak in the world. The first confirmed climb to the summit came on 29 May 1953, by Edmund Hillary of New Zealand and Tenzing Norgay, a Sherpa mountaineer.\nTheir expedition, led by John Hunt, used bottled oxygen and a carefully planned chain of camps up the mountain.\n\n\n== Climbing today ==\nAbove about 8,000 metres climbers enter what is nicknamed the death zone, where the air holds so little oxygen that the body cannot adapt. Most climbers use bottled oxygen and rely on teams of Sherpa guides to fix ropes and carry loads.\nSpring brings the busiest season, when short breaks in the weather open a narrow window for summit attempts.",
+     "pageimage": "Mount_Everest.svg",
+     "thumbnail": {
+      "source": "/offline/mount-everest.svg",
+      "width": 800,
+      "height": 500
+     }
+    }
+   ]
+  }
+ },
+ "commons": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": -1,
+     "ns": 6,
+     "title": "File:Mount_Everest.svg",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "extmetadata": {
+        "Artist": {
+         "value": "<a href=\"#\">ABYSS practice art</a>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "CC0 (practice image)",
+         "source": "commons-desc-page"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "claims": {
+  "entities": {
+   "Q9000002": {
+    "type": "item",
+    "id": "Q9000002",
+    "claims": {
+     "P2044": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P2044",
+        "datavalue": {
+         "value": {
+          "amount": "+8848.86",
+          "unit": "http://www.wikidata.org/entity/Q11573"
+         },
+         "type": "quantity"
+        },
+        "datatype": "quantity"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ],
+     "P17": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P17",
+        "datavalue": {
+         "value": {
+          "entity-type": "item",
+          "numeric-id": 837,
+          "id": "Q837"
+         },
+         "type": "wikibase-entityid"
+        },
+        "datatype": "wikibase-item"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ],
+     "P625": [
+      {
+       "mainsnak": {
+        "snaktype": "value",
+        "property": "P625",
+        "datavalue": {
+         "value": {
+          "latitude": 27.9881,
+          "longitude": 86.925,
+          "altitude": null,
+          "precision": 1e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+         },
+         "type": "globecoordinate"
+        },
+        "datatype": "globe-coordinate"
+       },
+       "type": "statement",
+       "rank": "normal"
+      }
+     ]
+    }
+   }
+  },
+  "success": 1
+ },
+ "labels": {
+  "entities": {
+   "Q837": {
+    "type": "item",
+    "id": "Q837",
+    "labels": {
+     "en": {
+      "language": "en",
+      "value": "Nepal"
+     }
+    }
+   },
+   "Q11573": {
+    "type": "item",
+    "id": "Q11573",
+    "labels": {
+     "en": {
+      "language": "en",
+      "value": "metre"
+     }
+    }
+   }
+  },
+  "success": 1
+ }
+}
