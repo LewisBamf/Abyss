@@ -299,7 +299,7 @@ html:not(.deep){touch-action:none}
   <div class="content">
     <h1 class="logo">ABYSS</h1>
     <p class="sub">dive deeper into the world</p>
-    <button class="dive" id="dive-btn" type="button" disabled>Dive deeper
+    <button class="dive" id="dive-btn" type="button">Begin dive
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
     </button>
     <button class="ghost filter-trigger" id="filter-home" type="button">☷ Filters</button>
@@ -467,11 +467,13 @@ async function fetchTopic(){
   if(t&&!fetchTopic.used){fetchTopic.used=1;return api('/api/subject?title='+encodeURIComponent(t))}
   return api('/api/discover',post(body()));
 }
-async function loadSubject(fb){
-  try{CATS=await api('/api/categories')}catch{}
-  try{return await fetchTopic()}catch(e){console.warn('ABYSS: using the built-in sample ('+e.message+'). Is the dev server running?');return fb}
+async function loadSubject(){
+  if(!CATS.length) CATS=await api('/api/categories');
+  return fetchTopic();
 }
-let TOPIC=await loadSubject(SAMPLE);[TOPIC.id,TOPIC.key].forEach(x=>x&&seen.add(x));
+// Render the landing page immediately. Never wait for Wikipedia before wiring the UI.
+let TOPIC=SAMPLE;[TOPIC.id,TOPIC.key].forEach(x=>x&&seen.add(x));
+const categoriesReady=api('/api/categories').then(v=>{CATS=v;return v}).catch(e=>{console.warn('ABYSS categories unavailable:',e);return []});
 /* ---- depth: 10 dives = Mariana Trench ---- */
 let N=TOPIC.stages.length;const MAX=10935,STEP=MAX/10,dm=i=>Math.round(i*STEP),f=n=>n.toLocaleString();
 const ZONES=[
@@ -642,7 +644,20 @@ hud();
 addStage(0);nx.textContent='· '+f(dm(1))+' m';setDepth(0);
 
 /* ---- intro -> dive: one continuous scroll ---- */
-const db=document.getElementById('dive-btn');db.disabled=false;db.addEventListener('click',()=>{app.inert=false;root.classList.add('deep');slowTo(ih(),1800)});
+const db=document.getElementById('dive-btn');
+db.addEventListener('click',async()=>{
+  if(db.disabled)return;
+  db.disabled=true;db.textContent='Preparing your dive…';
+  try{
+    await categoriesReady;
+    const t=await loadSubject();
+    if(!t||!Array.isArray(t.stages)||!t.stages.length)throw new Error('No suitable discovery came back. Please try again.');
+    showTopic(t,false);app.inert=false;root.classList.add('deep');slowTo(ih(),1200);
+  }catch(e){
+    console.error('ABYSS could not begin the dive:',e);
+    const note=document.createElement('div');note.className='topic-error';note.setAttribute('role','status');note.textContent='Could not start a live discovery: '+(e.message||'Please try again.');document.body.appendChild(note);setTimeout(()=>note.remove(),6000);
+  }finally{db.disabled=false;db.innerHTML='Begin dive';}
+});
 // Do not let the browser's restored scroll position strand the visitor inside the inert dive.
 requestAnimationFrame(()=>{window.scrollTo(0,0);frame()});
 document.addEventListener('click',e=>{if(!e.target.closest('[data-up]'))return;slowTo(0,1800,()=>{root.classList.remove('deep');app.inert=true})});
